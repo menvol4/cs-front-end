@@ -2,23 +2,93 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Чашка кави</title>
+    <title>Кавова продукція</title>
 </head>
 <body>
-<br>
-<img
-        src="https://thumbs.dreamstime.com/b/latte-art-coffee-showing-beautiful-design-white-cup-dark-background-372535167.jpg"
-        alt="Cappuccino"
-        width="300"
->
-<h2>Cappuccino</h2>
-<span style="color: grey;">Зроблено за фірмовим рецептом</span>
-<h4>3.00$</h4>
-<div>Склад:</div>
-<ol>
-    <li>Вода</li>
-    <li><a href="https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B2%D0%B0" target="_blank">Кава</a></li>
-    <li><span style="color: lightslategrey;">Молоко</span>!</li>
-</ol>
+
+<nav>
+    <ul>
+        <li><a href="#">Головна</a></li>
+        <li><a href="#">Каталог</a></li>
+        <li><a href="#">Контакти</a></li>
+    </ul>
+</nav>
+
+<main>
+    <article>
+        <h1>Про каву</h1>
+        <p>
+            Кава в зернах - це серцевина червоної кавової ягоди.
+            Для того, щоб її зібрати фермери виходять на плантації на світанку і йдуть тільки коли все занурюється в густі
+            сутінки.
+            Ретельне чищення, сушіння, акуратне фасування та дбайливе зберігання - все заради того, щоб Ви могли
+            насолоджуватися улюбленим напоєм щоранку.
+            Саме зернова кава максимально зберігає всі аромати та смакові нотки. Найкраще молоти кавові зерна перед
+            приготуванням.
+            У каталозі нашого онлайн-магазину представлений величезний вибір якісної кави на будь-який смак з доставкою по
+            Києву та Україні.
+        </p>
+    </article>
+</main>
+
+<section>
+    <h2>Каталог кави</h2>
+
+    <ul>
+        <li>
+            <img src="https://coffeeok.com.ua/media/catalog/product/cache/3/small_image/x200/17f82f742ffe127f42dca9de82fb58b1/2/4/2442055-1_5.jpg" alt="coffee_1">
+            <h3>Кава Lavazza Qualita Oro у зернах 1 кг</h3>
+            <p>Ціна: 1283 грн.</p>
+        </li>
+
+        <li>
+            <img src="https://coffeeok.com.ua/media/catalog/product/cache/3/small_image/x200/17f82f742ffe127f42dca9de82fb58b1/4/0/405.png" alt="coffee_2">
+            <h3>Кава Cavarro Quality Arabica у зернах 1 кг</h3>
+            <p>Ціна: 1292 грн.</p>
+        </li>
+
+        <li>
+            <img src="https://coffeeok.com.ua/media/catalog/product/cache/3/small_image/x200/17f82f742ffe127f42dca9de82fb58b1/1/0/1013352-1.png" alt="coffee_3">
+            <h3>Кава Lucaffe Etiopia Specialty в зернах з/б 250 г</h3>
+            <p>Ціна: 1655 грн.</p>
+        </li>
+    </ul>
+
+</section>
+
+<br><br>
+
+<aside>
+    <form>
+        <label for="search">Пошук:</label>
+        <input type="search" id="search" style="width: 200px">
+
+        <br><br>
+
+        <label for="price">Ціна:</label>
+        <select id="price" name="price">
+            <option value="any" selected>Будь-яка</option>
+            <option value="less_10">Менше 10$</option>
+            <option value="10_50">10–50$</option>
+            <option value="50_100">50–100$</option>
+            <option value="more_100">Більше 100$</option>
+        </select>
+
+        <br><br>
+
+        <label for="category">Категорія:</label>
+        <select id="category" name="category">
+            <option value="all" selected>Всі</option>
+            <option value="ground_coffee">Мелена кава</option>
+            <option value="grain_coffee">Кава у зернах</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Шукати</button>
+    </form>
+</aside>
+
 </body>
+
 </html>
